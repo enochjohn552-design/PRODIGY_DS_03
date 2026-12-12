@@ -1,0 +1,131 @@
+Customer Purchase Prediction Using Decision Tree Classifier
+
+Project Overview
+This project focuses on predicting customer purchase behaviour using Machine Learning, specifically a Decision Tree Classifier.
+The objective is to develop a predictive model that identifies whether a customer will subscribe to a bank's term deposit based on demographic information and previous marketing campaign interactions.
+The project uses the Bank Marketing Dataset and applies various Data Science techniques, including data exploration, preprocessing, model training, prediction, and performance evaluation.
+
+Project Objectives
+- Explore and understand customer marketing data.
+- Perform Exploratory Data Analysis (EDA).
+- Clean and preprocess the dataset.
+- Convert categorical variables into numerical representations.
+- Build and train a Decision Tree Classification model.
+- Predict customer subscription behaviour.
+- Evaluate model performance using classification metrics.
+- Visualize the trained Decision Tree and feature importance.
+
+Dataset Description
+The project uses the Bank Marketing Dataset, which contains customer demographic information and details about marketing campaigns.
+The dataset includes features such as:
+
+- Age
+- Job
+- Marital Status
+- Education
+- Housing Loan
+- Personal Loan
+- Contact Information
+- Campaign Duration
+- Previous Campaign Interactions
+
+Target Variable: `y`
+- `yes`: Customer subscribed to a term deposit.
+- `no`: Customer did not subscribe to a term deposit.
+
+The dataset used in this project contains approximately 4,119 records and 21 columns.
+Technologies and Libraries Used
+The project was developed using Python in Google Colab.
+
+The following libraries were used:
+- Pandas: Data manipulation and analysis.
+- NumPy: Numerical computations.
+- Matplotlib: Data visualization.
+- Seaborn: Statistical data visualization.
+- Scikit-learn: Machine Learning model development and evaluation.
+
+Project Methodology
+1. Data Loading
+Imported the Bank Marketing Dataset into Google Colab using Pandas.
+
+2. Exploratory Data Analysis (EDA)
+Examined the dataset structure, column names, data types, missing values, duplicate records, and descriptive statistics.
+
+3. Data Visualization
+Created visualizations to investigate customer age distribution, subscription patterns, job categories, and marital status.
+
+4. Data Preprocessing
+Identified categorical variables and converted them into numerical representations using Label Encoding.
+
+5. Feature Selection
+Separated the independent variables (X) from the target variable (y).
+
+6. Train-Test Split
+Divided the dataset into:
+- 80% training data.
+- 20% testing data.
+Used `random_state=42` and stratified sampling to maintain reproducibility and class proportions.
+
+7. Model Development
+Created a Decision Tree Classifier using:
+- Criterion: Gini
+- Maximum Depth: 5
+- Random State: 42
+
+8. Model Training
+Trained the classifier using the training dataset.
+
+9. Prediction
+Used the trained model to predict customer subscription outcomes on the testing dataset.
+
+10. Model Evaluation
+Evaluated the model using:
+- Accuracy Score
+- Confusion Matrix
+- Precision
+- Recall
+- F1-score
+
+11. Model Visualization
+Visualized the Decision Tree structure and feature importance to understand the model's decision-making process.
+
+Model Performance
+The Decision Tree Classifier achieved the following results:
+Evaluation Metric       Result 
+Accuracy                90.04% 
+Precision (Class 1)     55% 
+Recall (Class 1)        47%
+F1-score (Class 1)      51% 
+
+Confusion Matrix
+Predicted No                Predicted Yes 
+Actual No                     700  34 
+Actual Yes                    48   42 
+
+Key Findings
+- The model achieved an overall accuracy of approximately 90.04%.
+- The model performed better at identifying customers who did not subscribe.
+- The recall for customers who subscribed was 47%, indicating that the model missed some potential subscribers.
+- The dataset exhibits class imbalance, which affects the interpretation of overall accuracy.
+- Further model optimization is necessary to improve the identification of potential subscribers.
+
+Limitations and Future Improvements
+Although the model achieved promising overall accuracy, there are opportunities for improvement.
+Future improvements may include:
+- Applying class balancing techniques such as SMOTE.
+- Experimenting with different Decision Tree depths.
+- Performing hyperparameter tuning.
+- Applying cross-validation.
+- Comparing Decision Tree performance with Random Forest and Logistic Regression.
+- Improving recall for customers who subscribed.
+- Using a preprocessing pipeline to prevent data leakage.
+
+Conclusion
+This project demonstrates how Machine Learning can be applied to customer purchase prediction using a Decision Tree Classifier.
+Through data exploration, preprocessing, model development, and evaluation, the project provides insights into customer subscription behaviour.
+Although the model achieved 90.04% accuracy, its recall for actual subscribers indicates that further improvements are necessary.
+The project provides a practical foundation for understanding supervised Machine Learning and classification problems using Python.
+Project Category: Data Science / Machine Learning
+Algorithm: Decision Tree Classifier
+Development Environment:** Google Colab
+Programming Language: Python
